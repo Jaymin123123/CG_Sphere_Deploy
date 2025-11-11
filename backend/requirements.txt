@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+google-cloud-storage
+pandas
+numpy
+torch
+transformers
+openai
+python-docx
+PyMuPDF
+pdfminer.six
+pypdf2
+pytesseract
+pillow
